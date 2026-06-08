@@ -1,0 +1,21 @@
+services:
+  redis-gateway:
+    image: redis/redis-stack:latest
+    container_name: rag_redis_engine
+    ports:
+      - "6379:6379"   # Redis database listening port
+      - "8001:8001"   # RedisInsight GUI dashboard
+    environment:
+      - REDIS_ARGS=--save 60 1 --appendonly yes  # Ensure persistence to disk
+    volumes:
+      - redis_state_data:/data
+    networks:
+      - rag_mesh_network
+    restart: always
+
+networks:
+  rag_mesh_network:
+    driver: bridge
+
+volumes:
+  redis_state_data:

@@ -1,0 +1,3 @@
+# Drop raw .txt / .pdf knowledge-base documents here.
+# The default build seeds an in-memory mock corpus from app/main.py,
+# so this directory can stay empty for the demo.

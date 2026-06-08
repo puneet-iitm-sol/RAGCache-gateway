@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment
+.env
+
+# Model cache
+.cache/
+*.bin
+
+# OS
+.DS_Store
+
+# Logs
+*.log
